@@ -63,7 +63,7 @@ AI_IDS_Project/ | |-- app.py |-- intrusion_dataset.csv |-- requirements.txt |-- 
 Installation
 First, clone the repository:
 
-git clone https://github.com/Hamza Yasir/AI-Based Network Instrusion Detection System.git
+git clone https://github.com/IqraAhmed1/AI-Based Network Instrusion Detection System.git
 
 Then open the project folder:
 
